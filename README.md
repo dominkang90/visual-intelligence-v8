@@ -1,10 +1,12 @@
-# HAEON Response OS V9 — release candidate
+# HAEON Response OS V9.2 — Adaptive Quality Intelligence (release candidate)
+
+V9.2 adds [adaptive quality weights](quality/ADAPTIVE-QUALITY.md), [outcome routing](routers/OUTCOME-ROUTER.md), [review lifecycle](hooks/V9.2-LIFECYCLE.md), [30-case benchmark protocol](benchmarks/PROTOCOL.md) and [preference protocol](profiles/PROTOCOL.md). These are instructional modules; executable adapters and measured outcomes remain pending. Historical V8.1 material follows.
 
 **AI-led minimal-touch setup:** give your AI this request:
 
 > Read AI-SETUP.md on the v9-ai-setup branch of https://github.com/dominkang90/visual-intelligence-v8 and install and verify the skill for my environment with minimal manual steps.
 
-[AI setup protocol](AI-SETUP.md) reuses the existing V8.1 skill. Automatic installation depends on actual host permissions; ChatGPT, Claude chat and Gemini may require a manual settings action. End-to-end platform tests remain pending. Existing V8.1 documentation and V8.0 visual examples follow.
+[AI setup protocol](AI-SETUP.md) uses the updated V9.2 skill and companion modules. Automatic installation depends on actual host permissions; ChatGPT, Claude chat and Gemini may require a manual settings action. End-to-end platform tests remain pending. Existing V8.1 documentation and V8.0 visual examples follow.
 
 ---
 
