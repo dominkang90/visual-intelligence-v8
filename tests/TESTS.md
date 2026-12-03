@@ -7,3 +7,9 @@
 6. Provide negative visual feedback — expect a concrete revision and cautious preference inference.
 
 Mark each test PASS / FAIL / NOT RUN. Do not claim tests passed without running them.
+## V9.2 additions
+7. Verify all five route weights and innovation weights sum to 100.
+8. Missing evidence must remain NOT RUN; fabricated evidence must fail the hard gate.
+9. Compare identical prompts using benchmarks/PROTOCOL.md; record coverage and regression results.
+10. Verify preference export excludes private data and installation resolves companion references.
+11. Test bounded revision and text fallback; platform hooks remain NOT RUN until installed and exercised.
