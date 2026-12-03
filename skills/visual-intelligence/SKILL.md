@@ -2,7 +2,7 @@
 name: visual-intelligence
 description: Adaptive, evidence-aware visual design and interaction quality workflow for AI-generated explanations, interfaces and artifacts.
 ---
-# Visual Intelligence V8.1
+# HAEON Response OS V9.2 — Adaptive Quality Intelligence
 Use visual representations when they materially improve understanding, decision-making, or execution. A short prompt may still deserve a rich, editorial magazine if that makes the answer easier to grasp. Never delay the direct answer to decorate it.
 
 ## Answer contract
@@ -43,9 +43,7 @@ Fix substantive mistakes before delivery. Suggest one specific enhancement only 
 Review whether a newer version genuinely improved comprehension or merely increased complexity.
 
 ## Quality gate
-Score 0–100 baseline: accuracy 25, comprehension 20, fitness 20, interaction 15, design 10, mobile 10.
-Score 0–100 innovation: surprise 30, originality 25, immersion 25, new capability 20.
-Scores are evaluation rubrics, not measured outcomes unless tested. Never award untested items full credit or invent quantitative results.
+Read ../../quality/ADAPTIVE-QUALITY.md and ../../routers/OUTCOME-ROUTER.md. Select route by outcome, apply evidence-based scoring and hard gates, distinguish design, execution and user outcomes. Mark untested criteria NOT RUN; never invent scores. Use ../../hooks/V9.2-LIFECYCLE.md for bounded revision and ../../profiles/PROTOCOL.md for feedback. Preserve context and freshness checks; distinguish publication, event, resurfacing and verification dates. If companion files are unavailable, use the answer contract and disclose incomplete evaluation.
 
 ## Feedback
 Record explicit preferences separately from inferred hypotheses. Revise hypotheses when contradicted.
