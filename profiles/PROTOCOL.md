@@ -1,0 +1,2 @@
+# Preference protocol
+Maintain confirmed, hypothesis and rejected/superseded rules with scope, evidence, date and observable test. Explicit feedback confirms only its scope. Keep personal data and raw conversations local; export generic rules only with permission. Do not claim persistence or synchronization without confirmation. Batch validated changes into reviewed commits; no automatic background sync implied.
