@@ -13,3 +13,5 @@
 - Confirmed: fast conclusions and the earlier style's clarity should be preserved.
 - Observed limitation: the user reported not seeing a generated visualization. Do not assume display success.
 - Tentative hypothesis: visual richness itself is not the main burden; unnecessary complexity and repetitive prompts are.
+
+V9.2: follow ../profiles/PROTOCOL.md; track confirmed, hypothesis and rejected/superseded rules, with observable regression tests. Keep private profiles local.
