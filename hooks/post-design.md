@@ -12,3 +12,5 @@
 - Report what was tested and what was not.
 
 This file does not automatically run tests.
+
+V9.2: apply ../quality/ADAPTIVE-QUALITY.md, hard gates and evidence coverage; distinguish design, execution and user outcomes. Recheck after bounded revision. Do not force a score into every answer.
