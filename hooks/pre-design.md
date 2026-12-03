@@ -11,3 +11,5 @@
 - Do not force a visualization or a follow-up question solely to satisfy a template.
 
 This Markdown checklist is not an executable ChatGPT hook.
+
+V9.2: select the outcome route and visual strategy in ../routers/OUTCOME-ROUTER.md; choose corresponding weights before evaluating the answer.
