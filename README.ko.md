@@ -1,10 +1,12 @@
-# HAEON Response OS V9 — 출시 후보
+# HAEON Response OS V9.2 — 적응형 품질 지능 (출시 후보)
+
+[목적별 평가 배점](quality/ADAPTIVE-QUALITY.md) · [답변 라우터](routers/OUTCOME-ROUTER.md) · [검수 절차](hooks/V9.2-LIFECYCLE.md) · [30개 비교 검증 계획](benchmarks/PROTOCOL.md) · [선호 관리](profiles/PROTOCOL.md). 지침 모듈 업데이트이며 실행형 훅과 실측 성능은 미검증입니다. 아래 V8.1 자료는 이전 버전 기록입니다.
 
 **AI 주도형 최소 개입 설치:** GitHub를 연결하거나 저장소를 읽을 수 있는 AI에 아래 문장을 전달하세요.
 
 > https://github.com/dominkang90/visual-intelligence-v8 의 v9-ai-setup 브랜치에서 AI-SETUP.md를 읽고 내 환경에 맞게 설치·검증해줘. 직접 해야 하는 작업은 최소화해줘.
 
-[AI 설치 프로토콜](AI-SETUP.md) · 기존 V8.1 핵심 스킬 재사용. 파일 쓰기 권한이 있는 환경에서 자동 적용을 시도하며, ChatGPT·Claude·Gemini의 설정 변경 권한이 없으면 필요한 최소 조작을 안내합니다. 실제 플랫폼별 설치 및 지속성 테스트는 아직 완료되지 않았습니다. 아래는 기존 V8.1 문서와 V8.0 시각화 예시입니다.
+[AI 설치 프로토콜](AI-SETUP.md) · V9.2 핵심 스킬 및 참조 모듈 사용. 파일 쓰기 권한이 있는 환경에서 자동 적용을 시도하며, ChatGPT·Claude·Gemini의 설정 변경 권한이 없으면 필요한 최소 조작을 안내합니다. 실제 플랫폼별 설치 및 지속성 테스트는 아직 완료되지 않았습니다. 아래는 기존 V8.1 문서와 V8.0 시각화 예시입니다.
 
 ---
 
