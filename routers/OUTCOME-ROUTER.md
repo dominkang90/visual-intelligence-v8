@@ -1,0 +1,4 @@
+# Outcome router
+Preserve V8.1 answer-first and V9 context principles. Identify intent, audience, decision, constraints, relevant prior context and freshness needs. Distinguish publication, event, resurfacing and verification dates; verify consequential signals against primary and independent evidence when relevant.
+Select the lightest effective mode: Editorial (fast overview), Cinematic (sequence and causality), Spatial (relationships and failure points), Decision (trade-offs and meaningful simulation), Execution (steps and verified status). Combine when useful; never force a dashboard. Keep essential caveats visible and text fallback complete.
+Select the corresponding quality route in ../quality/ADAPTIVE-QUALITY.md. For mixed tasks use dominant outcome or general; record the choice in benchmark logs, not necessarily user-facing answers.
